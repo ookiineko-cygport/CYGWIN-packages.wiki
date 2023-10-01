@@ -6,6 +6,8 @@ So here are the instructions how you can build and install it from source for yo
 
 ### 1.Build & install the initial pacman
 
+install the depended packages: bash-completion-devel, asciidoc, libgpgme-devel, libarchive-devel, libssl-devel, liblzo2-devel, liblzma-devel, liblz4-devel, libxml2-devel, libbcrypt-devel, libcurl-devel, libnghttp2-devel, libidn2-devel, libssh2-devel, libgsasl-devel, libpsl-devel, openldap-devel, libzstd-devel, libbrotli-devel
+
 ````shell
 $ cd ~
 $ git clone --depth=1 https://github.com/ookiineko-cygport/cygwin-pacman.git && cd cygwin-pacman  # clone repository
@@ -16,8 +18,8 @@ $ LDFLAGS=" -static-libgcc" meson build-x86_64 \
     --localstatedir=/var \
     --default-library=static \
     -Dbuildstatic=true \
-    -Ddoc=enabled \
-    -Ddoxygen=enabled \
+    -Ddoc=disabled \
+    -Ddoxygen=disabled \
     -Dgpgme=enabled \
     -Dcurl=enabled \
     -Duse-git-version=false \
